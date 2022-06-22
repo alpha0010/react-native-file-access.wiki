@@ -1,4 +1,4 @@
-If you do not wish to, or cannot use autolinking, manually install react-native-file-access as follows.
+If you do not wish to or cannot use autolinking, manually install react-native-file-access as follows.
 
 ## Android
 
@@ -62,3 +62,25 @@ index c673ffd..f7490eb 100644
 ```
 
 ## iOS
+
+Manual installation on iOS requires your project be managed via CocoaPods.
+
+Add `pod 'react-native-file-access', :path => '../node_modules/react-native-file-access'` to the `target 'YourApp' do` section in `ios/Podfile`. (Note that the context in the following diff will vary depending on your version of React Native; just add the line somewhere in the main `target` block.)
+
+```diff
+diff --git a/ios/Podfile b/ios/Podfile
+index 4fa9438..fbaf331 100644
+--- a/ios/Podfile
++++ b/ios/Podfile
+@@ -24,6 +24,8 @@ target 'ManualInstall' do
+     # Pods for testing
+   end
+ 
++  pod 'react-native-file-access', :path => '../node_modules/react-native-file-access'
++
+   # Enables Flipper.
+   #
+   # Note that if you have use_frameworks! enabled, Flipper will not work and
+```
+
+Install dependencies via: `cd ios && pod install`.
