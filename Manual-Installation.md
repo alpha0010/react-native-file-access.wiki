@@ -36,7 +36,7 @@ index ed42bbf..63f3d27 100644
      debugImplementation("com.facebook.flipper:flipper:${FLIPPER_VERSION}") {
 ```
 
-Register the package with react native in `android/app/src/main/java/[...]/MainApplication.java` function `getPackages()`. (Path will vary based on your app's name.)
+Register the package with React Native in `android/app/src/main/java/[...]/MainApplication.java` function `getPackages()`. (Path will vary based on your app's name.)
 
 ```diff
 diff --git a/android/app/src/main/java/com/manualinstall/MainApplication.java b/android/app/src/main/java/com/manualinstall/MainApplication.java
